@@ -14,11 +14,7 @@ const products = [
   "Toughened / Tempered Glass",
   "Laminated Safety Glass",
   "Insulated Glass Units (IGU)",
-  "Float Glass",
-  "Reflective Glass",
   "Frosted & Decorative Glass",
-  "Structural Glazing Glass",
-  "Wired Glass",
 ];
 
 const services = [
@@ -35,6 +31,7 @@ const quickLinks = [
   { label: "About Us", href: "/about" },
   { label: "Products", href: "/products" },
   { label: "Services", href: "/services" },
+  { label: "Gallery", href: "/gallery" },
   { label: "Projects", href: "/projects" },
   { label: "Contact", href: "/contact" },
 ];

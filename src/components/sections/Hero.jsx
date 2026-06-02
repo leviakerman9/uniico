@@ -13,7 +13,7 @@ const trustBadges = [
 
 export default function Hero() {
   return (
-    <section className="relative min-h-screen flex flex-col bg-[#bdd4de] overflow-hidden">
+    <section className="relative min-h-screen flex flex-col bg-[#d8f4f3] overflow-hidden">
       {/* Background geometric pattern */}
       <div className="absolute inset-0 pointer-events-none">
         {/* Subtle grid overlay — dark on light bg */}
