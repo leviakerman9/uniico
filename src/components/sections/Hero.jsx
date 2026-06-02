@@ -13,7 +13,7 @@ const trustBadges = [
 
 export default function Hero() {
   return (
-    <section className="relative min-h-screen flex flex-col bg-[#d8f4f3] overflow-hidden">
+    <section className="relative min-h-screen flex flex-col bg-[#D1E5EF] overflow-hidden">
       {/* Background geometric pattern */}
       <div className="absolute inset-0 pointer-events-none">
         {/* Subtle grid overlay — dark on light bg */}
@@ -33,19 +33,28 @@ export default function Hero() {
         <div className="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-[#bdd4de] to-transparent" />
 
         {/* Soft glow orbs */}
-        <div className="absolute top-1/4 right-1/4 w-96 h-96 bg-white/20 rounded-full blur-3xl" />
-        <div className="absolute bottom-1/3 left-1/5 w-80 h-80 bg-[#7aafc4]/20 rounded-full blur-3xl" />
+        <div className="absolute top-1/4 right-1/4 w-96 h-96 bg-[#7aafc4]/25 rounded-full blur-3xl" />
+        <div className="absolute bottom-1/3 left-1/5 w-80 h-80 bg-[#5a96b0]/20 rounded-full blur-3xl" />
 
         {/* Glass panel visual — right side */}
         <div className="absolute right-0 top-0 h-full w-2/5 hidden xl:block">
-          <div className="absolute right-16 top-24 w-72 h-[520px] border border-[#0f2644]/15 bg-white/20 rounded-sm backdrop-blur-sm shadow-xl shadow-[#0f2644]/5">
-            <div className="absolute inset-0 glass-shimmer rounded-sm" />
-            <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#0f2644]/20 to-transparent" />
-            <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#0f2644]/10 to-transparent" />
-            <div className="absolute left-8 top-8 right-8 bottom-8 border border-[#0f2644]/10 rounded-sm" />
+          <div className="absolute right-16 top-24 w-72 h-[520px] border border-[#0f2644]/30 bg-[#7aafc4]/20 rounded-sm backdrop-blur-sm shadow-xl shadow-[#0f2644]/10">
+            <div className="absolute inset-0 rounded-sm overflow-hidden">
+              <div
+                className="absolute inset-0"
+                style={{
+                  background: "linear-gradient(90deg, transparent 25%, rgba(15,38,68,0.07) 50%, transparent 75%)",
+                  backgroundSize: "200% auto",
+                  animation: "shimmer 3s linear infinite",
+                }}
+              />
+            </div>
+            <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#0f2644]/40 to-transparent" />
+            <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#0f2644]/25 to-transparent" />
+            <div className="absolute left-8 top-8 right-8 bottom-8 border border-[#0f2644]/20 rounded-sm" />
           </div>
-          <div className="absolute right-0 top-32 w-52 h-80 border border-[#0f2644]/10 bg-white/10 rounded-sm">
-            <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#0f2644]/15 to-transparent" />
+          <div className="absolute right-0 top-32 w-52 h-80 border border-[#0f2644]/20 bg-[#7aafc4]/12 rounded-sm">
+            <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#0f2644]/30 to-transparent" />
           </div>
         </div>
       </div>
@@ -64,8 +73,8 @@ export default function Hero() {
           {/* Headline */}
           <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-[#0f2644] leading-[1.05] tracking-tight mb-6 animate-fade-in-up">
             Precision Glass
-            <span className="block text-blue-700"> for Every</span>
-            <span className="block text-[#1a3a5c]">
+            <span className="block text-[#0f2644]"> for Every</span>
+            <span className="block text-[#0f2644]">
               Structure.
             </span>
           </h1>

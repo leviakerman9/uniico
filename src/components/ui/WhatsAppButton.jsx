@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-const WHATSAPP_NUMBER = "919876543210";
+const WHATSAPP_NUMBER = "917400530206";
 const DEFAULT_MESSAGE =
   "Hello, I am interested in your glass products and would like to get a quote.";
 

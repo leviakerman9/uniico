@@ -10,9 +10,7 @@ const productOptions = [
   "Toughened / Tempered Glass",
   "Laminated Safety Glass",
   "Insulated Glass Units (IGU)",
-  "Reflective / Solar Control Glass",
   "Frosted / Decorative Glass",
-  "Structural Glazing Glass",
   "Other / Custom",
 ];
 
@@ -58,7 +56,7 @@ export default function InquiryForm() {
       setLoading(false);
       setSubmitted(true);
       window.open(
-        `https://wa.me/919876543210?text=${encodeURIComponent(msg)}`,
+        `https://wa.me/917400530206?text=${encodeURIComponent(msg)}`,
         "_blank"
       );
     }, 600);
