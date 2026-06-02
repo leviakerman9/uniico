@@ -1,4 +1,5 @@
 import Hero from "@/components/sections/Hero";
+import PartnersSlider from "@/components/sections/PartnersSlider";
 import ProductsSection from "@/components/sections/ProductsSection";
 import WhyChooseUs from "@/components/sections/WhyChooseUs";
 import ProcessSection from "@/components/sections/ProcessSection";
@@ -17,6 +18,7 @@ export default function HomePage() {
     <>
       <Hero />
       <ProductsSection />
+      <PartnersSlider />
       <WhyChooseUs />
       <ProcessSection />
       <CertificationsSection />
