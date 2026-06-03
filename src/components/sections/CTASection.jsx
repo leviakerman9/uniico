@@ -38,7 +38,7 @@ export default function CTASection() {
         {/* Action cards */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto mb-12">
           <a
-            href="tel:+919876543210"
+            href="tel:+917400530206"
             className="flex flex-col items-center gap-3 bg-white/5 hover:bg-white/10 border border-white/10 hover:border-blue-400/30 rounded-sm p-6 transition-all group"
           >
             <div className="w-12 h-12 bg-blue-900/60 border border-blue-700/40 rounded-sm flex items-center justify-center group-hover:bg-blue-800/60 transition-colors">
@@ -46,12 +46,12 @@ export default function CTASection() {
             </div>
             <div>
               <p className="text-white font-semibold text-sm">Call Us</p>
-              <p className="text-blue-300/60 text-xs mt-0.5">+91 98765 43210</p>
+              <p className="text-blue-300/60 text-xs mt-0.5">+9174005 30206</p>
             </div>
           </a>
 
           <a
-            href="https://wa.me/919876543210?text=Hello%2C%20I%20need%20a%20glass%20quote."
+            href="https://wa.me/917400530209?text=Hello%2C%20I%20need%20a%20glass%20quote."
             target="_blank"
             rel="noopener noreferrer"
             className="flex flex-col items-center gap-3 bg-green-900/20 hover:bg-green-800/30 border border-green-700/30 hover:border-green-500/40 rounded-sm p-6 transition-all group"
