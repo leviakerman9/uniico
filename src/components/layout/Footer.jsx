@@ -147,19 +147,19 @@ export default function Footer() {
               <div className="flex gap-3">
                 <MapPin className="w-4 h-4 text-blue-400 shrink-0 mt-0.5" />
                 <div className="text-sm text-blue-100/60 leading-relaxed">
-                  Plot No. 45, Industrial Area,
-                  <br />
-                  Gwalior — 474 001,
+                  119 / A, MPIDC, Malanpur, Gwalior
                   <br />
                   Madhya Pradesh, India
+                  <br />
+                  Pincode:477117
                 </div>
               </div>
               <a
-                href="tel:+919876543210"
+                href="tel:+917400530206"
                 className="flex items-center gap-3 text-sm text-blue-100/60 hover:text-blue-300 transition-colors"
               >
                 <Phone className="w-4 h-4 text-blue-400 shrink-0" />
-                +91 98765 43210
+                +91 74005 30206
               </a>
               <a
                 href="tel:+917512345678"
@@ -169,11 +169,13 @@ export default function Footer() {
                 0751 234 5678 (Landline)
               </a>
               <a
-                href="mailto:info@uniicoglass.com"
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=uniicoglassindia@gmail.com"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="flex items-center gap-3 text-sm text-blue-100/60 hover:text-blue-300 transition-colors"
               >
                 <Mail className="w-4 h-4 text-blue-400 shrink-0" />
-                info@uniicoglass.com
+                uniicoglassindia@gmail.com
               </a>
               <a
                 href="mailto:sales@uniicoglass.com"
@@ -185,7 +187,7 @@ export default function Footer() {
 
               {/* WhatsApp */}
               <a
-                href="https://wa.me/919876543210?text=Hello%2C%20I%20am%20interested%20in%20your%20glass%20products."
+                href="https://wa.me/917400530209?text=Hello%2C%20I%20am%20interested%20in%20your%20glass%20products."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 mt-2 bg-green-600/20 hover:bg-green-600/30 border border-green-600/30 text-green-400 text-sm px-4 py-2.5 rounded transition-colors"
