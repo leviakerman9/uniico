@@ -69,11 +69,11 @@ export default function ProductsSection() {
         </div>
 
         {/* Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-px bg-slate-200">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-px bg-slate-300">
           {products.map((product, i) => (
             <div
               key={product.title}
-              className="bg-white p-8 hover:bg-slate-50 transition-colors group cursor-default"
+              className="bg-white p-8 hover:bg-slate-100 transition-colors group cursor-default"
             >
               <div className="flex items-start justify-between mb-6">
                 <span className="text-5xl font-black text-slate-100 leading-none select-none">

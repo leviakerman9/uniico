@@ -101,7 +101,7 @@ export default function ProcessSection() {
           </div>
           <div className="flex gap-3 shrink-0">
             <a
-              href="https://wa.me/919876543210?text=I%20would%20like%20to%20schedule%20a%20factory%20visit."
+              href="https://wa.me/917400530209?text=I%20would%20like%20to%20schedule%20a%20factory%20visit."
               target="_blank"
               rel="noopener noreferrer"
               className="bg-green-600 hover:bg-green-500 text-white text-sm font-semibold px-6 py-3 rounded-sm transition-colors flex items-center gap-2"
@@ -112,7 +112,7 @@ export default function ProcessSection() {
               Schedule a Visit
             </a>
             <a
-              href="tel:+919876543210"
+              href="tel:+917400530206"
               className="border border-blue-600/40 text-blue-200 hover:bg-blue-800/40 text-sm font-semibold px-6 py-3 rounded-sm transition-colors"
             >
               Call Us
