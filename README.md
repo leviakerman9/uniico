@@ -42,8 +42,6 @@ npm start
 - **Tailwind CSS v4**
 - **shadcn/ui** (Button, Card, Sheet, Input, Textarea, Badge, etc.)
 - **lucide-react** icons
-- Frontend-only — no backend, database, or auth
-
 ## Contact Actions
 
 All contact actions use:
