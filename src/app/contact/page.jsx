@@ -27,17 +27,17 @@ const contactChannels = [
   {
     icon: MessageSquare,
     label: "WhatsApp",
-    value: "+91 98765 43210",
+    value: "+91 74005 30209",
     sub: "Quick response — 7 days",
-    href: "https://wa.me/919876543210?text=Hello%2C%20I%20have%20a%20glass%20enquiry.",
+    href: "https://wa.me/917400530209?text=Hello%2C%20I%20have%20a%20glass%20enquiry.",
     color: "text-green-500",
   },
   {
     icon: Mail,
     label: "General Enquiries",
-    value: "info@uniicoglass.com",
+    value: "uniicoglassindia@gmail.com",
     sub: "Response within 24 hours",
-    href: "mailto:info@uniicoglass.com",
+    href: "https://mail.google.com/mail/?view=cm&fs=1&to=uniicoglassindia@gmail.com",
     color: "text-blue-500",
   },
   {
@@ -96,15 +96,14 @@ export default function ContactPage() {
                   <p className="font-semibold text-[#0f2644] mb-1">
                     Uniico Glass India Pvt Ltd
                   </p>
-                  Plot No. 45, Phase II Industrial Area,
-                  <br />
-                  Gwalior — 474 001,
+                  119 / A, MPIDC, Malanpur, Gwalior
                   <br />
                   Madhya Pradesh, India
                   <br />
+                   pincode:477117
                   <br />
                   <a
-                    href="https://maps.google.com/?q=Gwalior+Industrial+Area"
+                    href="https://maps.app.goo.gl/RqjRRkAPMHZ4dZFJ8"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-blue-600 hover:underline text-xs font-medium"

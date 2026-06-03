@@ -9,12 +9,12 @@ export const metadata = {
 };
 
 const factoryImages = [
-  { src: "/images/gallery/gal1.jpeg" },
-  { src: "/images/gallery/gal2.jpeg" },
-  { src: "/images/gallery/gal3.jpeg" },
-  { src: "/images/gallery/gal4.jpeg" },
-  { src: "/images/gallery/gal5.jpeg" },
-  { src: "/images/gallery/gal6.jpeg" },
+  { src: "/images/gallery/gal1.jpeg", caption: "Uniico Glass facility" },
+  { src: "/images/gallery/gal2.jpeg", caption: "Uniico Glass facility" },
+  { src: "/images/gallery/gal3.jpeg", caption: "Uniico Glass facility" },
+  { src: "/images/gallery/gal4.jpeg", caption: "Uniico Glass facility" },
+  { src: "/images/gallery/gal5.jpeg", caption: "Uniico Glass facility" },
+  { src: "/images/gallery/gal6.jpeg", caption: "Uniico Glass facility" },
 ];
 
 
