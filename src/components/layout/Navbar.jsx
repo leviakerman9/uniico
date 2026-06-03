@@ -47,31 +47,31 @@ export default function Navbar() {
           : "bg-transparent"
       )}
     >
-      {/* Top bar */}
+      {/* Top bar — home page only, hides on scroll */}
       <div
         className={cn(
           "border-b border-white/10 transition-all duration-300 overflow-hidden",
-          scrolled ? "h-0 opacity-0" : "h-9 opacity-100"
+          !isHome || scrolled ? "h-0 opacity-0" : "h-9 opacity-100"
         )}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 h-9 flex items-center justify-between">
-          <p className="text-xs text-blue-200/70 hidden sm:block">
+          <p className="text-xs text-[#0f2644] hidden sm:block">
             ISO 9001:2015 Certified Manufacturer — Gwalior, Madhya Pradesh
           </p>
-          <div className="flex items-center gap-4 text-xs text-blue-100/80">
+          <div className="flex items-center gap-4 text-xs text-[#0f2644]">
             <a
               href="tel:+919876543210"
-              className="flex items-center gap-1 hover:text-white transition-colors"
+              className="flex items-center gap-1  hover:text-blue-700 transition-colors"
             >
               <Phone className="w-3 h-3" />
-              +91 98765 43210
+              +91 74005 30209
             </a>
             <span className="text-white/20">|</span>
             <a
-              href="mailto:info@uniicoglass.com"
-              className="hover:text-white transition-colors hidden sm:inline"
+              href="mailto:uniicoglassindia@gmail.com"
+              className="hover:text-blue-700 transition-colors hidden sm:inline"
             >
-              info@uniicoglass.com
+              uniicoglassindia@gmail.com
             </a>
           </div>
         </div>
@@ -92,10 +92,16 @@ export default function Navbar() {
             />
           </div>
           <div>
-            <div className="text-white font-bold text-sm leading-tight tracking-wide">
+            <div className={cn(
+              "font-bold text-sm leading-tight tracking-wide transition-colors duration-300",
+              scrolled || !isHome ? "text-white" : "text-[#0f2644]"
+            )}>
               UNIICO GLASS
             </div>
-            <div className="text-blue-300/70 text-[10px] tracking-widest uppercase leading-tight">
+            <div className={cn(
+              "text-[10px] tracking-widest uppercase leading-tight transition-colors duration-300",
+              scrolled || !isHome ? "text-white" : "text-[#0f2644]/70"
+            )}>
               India Pvt Ltd
             </div>
           </div>
@@ -110,8 +116,12 @@ export default function Navbar() {
               className={cn(
                 "px-4 py-2 text-sm font-medium rounded-sm transition-all duration-200",
                 pathname === link.href
-                  ? "text-blue-300 bg-blue-500/10"
-                  : "text-blue-100/80 hover:text-white hover:bg-white/5"
+                  ? scrolled || !isHome
+                    ? "text-blue-300 bg-blue-500/10"
+                    : "text-[#0f2644] bg-[#0f2644]/10"
+                  : scrolled || !isHome
+                    ? "text-blue-100/80 hover:text-white hover:bg-white/5"
+                    : "text-[#0f2644]/80 hover:text-[#0f2644] hover:bg-[#0f2644]/5"
               )}
             >
               {link.label}
@@ -124,9 +134,9 @@ export default function Navbar() {
           <Button
             asChild
             size="sm"
-            className="bg-blue-600 text-white border-0 rounded-s-sm font-medium tracking-wide hover:bg-blue-500/10 hover:text-white"
+            className="bg-blue-600 text-white border-0 rounded-s-sm font-medium tracking-wide hover:bg-blue-500 hover:text-white"
           >
-            <a href="tel:+919876543210" className="flex items-center">
+            <a href="tel:+917400530209" className="flex items-center">
               <Phone className="w-3.5 h-3.5 mr-1.5 shrink-0" />
               Call Now
             </a>
@@ -135,7 +145,7 @@ export default function Navbar() {
             asChild
             size="sm"
             variant="outline"
-            className="border-blue-400/40 bg-blue-600 text-white hover:bg-blue-500/10 hover:text-white rounded-sm font-medium"
+            className="tracking-wide border-0 bg-blue-600 text-white hover:bg-blue-500 hover:text-white rounded-s-sm font-medium"
           >
             <Link href="/contact">contact us</Link>
           </Button>
@@ -143,10 +153,8 @@ export default function Navbar() {
 
         {/* Mobile menu */}
         <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
-          <SheetTrigger asChild className="lg:hidden">
-            <button className="text-white p-2 hover:bg-white/10 rounded transition-colors">
-              <Menu className="w-5 h-5" />
-            </button>
+          <SheetTrigger className="lg:hidden text-white p-2 hover:bg-white/10 rounded transition-colors">
+            <Menu className="w-5 h-5" />
           </SheetTrigger>
           <SheetContent
             side="right"

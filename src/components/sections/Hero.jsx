@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight, Phone, ChevronDown, Shield, Award, Factory } from "lucide-react";
+import { ArrowRight, Phone, ChevronDown, Shield, Award, Factory, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 
@@ -106,9 +106,9 @@ export default function Hero() {
               size="lg"
               className="bg-[#0f2644] hover:bg-[#1a3a5c] text-white rounded-sm font-semibold tracking-wide px-8 h-12 shadow-lg shadow-[#0f2644]/30"
             >
-              <Link href="/contact">
+              <Link href="/contact" className="flex item-center">
                 Request a Quote
-                <ArrowRight className="ml-2 w-4 h-4" />
+                <ArrowRight className="ml-2 w-4 h-4 shrink-0" />
               </Link>
             </Button>
             <Button
@@ -118,6 +118,22 @@ export default function Hero() {
               className="border-[#0f2644]/40 text-[#0f2644] bg-white/30 hover:bg-white/50 hover:border-[#0f2644]/60 rounded-sm font-semibold h-12 px-8 backdrop-blur-sm"
             >
               <Link href="/products">View Products</Link>
+            </Button>
+            <Button
+              asChild
+              size="lg"
+              variant="ghost"
+              className="text-[#0f2644]/80 hover:text-[#0f2644] hover:bg-white/30 rounded-sm h-12 px-6"
+            >
+              <a
+                href="https://maps.app.goo.gl/RqjRRkAPMHZ4dZFJ8"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center"
+              >
+                <MapPin className="w-4 h-4 mr-2 shrink-0" />
+                Get Directions
+              </a>
             </Button>
             <Button
               asChild
