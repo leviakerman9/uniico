@@ -83,7 +83,7 @@ export default function Navbar() {
         <Link href="/" className="flex items-center gap-3 shrink-0 group">
           <div className="w-10 h-10 bg-blue-500/20 border-2 rounded-xl border-blue-400/30 flex items-center justify-center group-hover:bg-blue-500/30 transition-colors">
             <Image
-              src="/images/logoun.png"
+              src="/images/logoun.svg"
               alt="Uniico Glass"
               width={40}
               height={40}
