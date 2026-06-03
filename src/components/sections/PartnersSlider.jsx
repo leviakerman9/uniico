@@ -1,11 +1,14 @@
+import Image from "next/image";
+
+
 const partners = [
-  { name: "Saint-Gobain", abbr: "SG" },
-  { name: "Asahi India Glass", abbr: "AIS"},
-  { name: "Firstly", abbr: "Firstly" },
-  { name: "Sisecam", abbr: "Sis" },
-  { name: "Goldplus", abbr: "Gdp" },
-  { name: "Gopal glass", abbr: "Gg"},
+  { name: "Saint-Gobain", logo: "/images/partners/saintgobin.jpeg" },
+  { name: "Asahi India Glass", logo: "/images/partners/ais.jpeg" },
+  { name: "Sisecam", logo: "/images/partners/siscam.jpeg" },
+  { name: "Goldplus", logo: "/images/partners/goldplus.jpeg" },
+  { name: "Gopal Glass", logo: "/images/partners/gopalplus.jpeg" },
 ];
+
 
 /* Duplicate for seamless infinite loop */
 const items = [...partners, ...partners];
@@ -44,9 +47,12 @@ export default function PartnersSlider() {
             >
               {/* Logo area */}
               <div className="w-full h-24 bg-[#bdd4de]/15 group-hover:bg-[#bdd4de]/25 transition-colors flex items-center justify-center">
-                <span className="text-2xl font-black text-[#0f2644]/30 group-hover:text-[#0f2644]/50 tracking-tight transition-colors select-none">
-                  {partner.abbr}
-                </span>
+                <Image
+                src={partner.logo}
+                alt={partner.name}
+                width={120}
+                height={60}
+                className="object-contain w-full h-full"/>
               </div>
 
               {/* Caption */}
